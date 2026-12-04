@@ -57,7 +57,7 @@ public class Product extends InventoryItem {
         System.out.println("Product Name: " + getName());
         System.out.println("Product Type: " + getProductType());
         System.out.println("Category: " + category.getName());
-        System.out.printf("Price: ₱%.2f%n", getPrice());
+        System.out.printf("Price: PHP %.2f%n", getPrice());
         System.out.println("Available Quantity: " + stockDetails.getQuantity());
         System.out.println("Reorder Level: " + stockDetails.getReorderLevel());
         System.out.println("----------------------------------------");
