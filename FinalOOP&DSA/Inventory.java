@@ -348,7 +348,7 @@ public class Inventory {
         System.out.println("Total Products: " + products.size());
         System.out.println("Total Categories: " + categories.size());
         System.out.println("Total Stock Units: " + totalQuantity);
-        System.out.printf("Total Inventory Value: ₱%.2f%n", totalValue);
+        System.out.printf("Total Inventory Value: PHP %.2f%n", totalValue);
         System.out.println("Low-Stock Products: " + lowStockCount);
         System.out.println("Total Transactions: " + transactions.size());
         System.out.println("========================================");
